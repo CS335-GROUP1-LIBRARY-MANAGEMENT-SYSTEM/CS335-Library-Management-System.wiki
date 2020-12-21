@@ -1,4 +1,3 @@
-## **FUNCTIONAL REQUIREMENTS**
 1.	The system should allow the administrator to add librarians to the system.
 2.	The system should allow user registration
 3.	The system should allow local management of books.
@@ -16,3 +15,5 @@
 14.	The system should provide online accessed materials
 15.	The system should restrict downloadable materials
 16.	The system should allow users to provide their complaints which will be reviewed by the system administrator
+
+[NON-FUNCTIONAL REQUIREMENTS](https://github.com/maryam059/CS335-Library-Management-System/wiki/NON-FUNCTIONAL-REQUIREMENTS)
