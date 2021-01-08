@@ -1,0 +1,1 @@
+![Business flow chart](https://github.com/maryam059/CS335-Library-Management-System/blob/main/Business_flow_chart-1.jpg?raw=true)
