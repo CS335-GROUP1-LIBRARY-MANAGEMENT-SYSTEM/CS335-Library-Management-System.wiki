@@ -68,6 +68,7 @@
 1. Add a feature to allow the librarian to renew the membership of an applicant if he/she has paid on the registration page.
 1. Create a page to allow the member to renew their membership online if he/she has paid.
 1. Create a page where administrator can view all librarians using the list view page. (Dependent on 31)
+1. Test the system.
 
 
  
