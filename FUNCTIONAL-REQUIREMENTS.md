@@ -15,6 +15,6 @@
 14.	The system should provide online accessed materials
 15.	The system should restrict downloadable materials
 16.	The system should allow users to provide their complaints which will be reviewed by the system administrator
-17.     The system should have cloud reading feature.
+
 
 [NON-FUNCTIONAL REQUIREMENTS](https://github.com/maryam059/CS335-Library-Management-System/wiki/NON-FUNCTIONAL-REQUIREMENTS)
