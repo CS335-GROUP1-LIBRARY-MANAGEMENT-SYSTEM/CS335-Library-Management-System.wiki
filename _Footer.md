@@ -12,10 +12,10 @@ Schedule risk
 this occurs when time is not estimated well for the project that time for submitting is exceeded
 
 Scope risk
-sometimes the stakeholder and the users expectation are not meet by the project that lead todifficultiness to read back and make changes leading to technical debt
+sometimes the stakeholder and the users expectation are not meet by the project that lead to difficultness to read back and make changes leading to technical debt
 
 Ownership risk
-this occurs when there is lack of a team memmber who takes responsibilities for delivering the software
+this occurs when there is lack of a team member who takes responsibilities for delivering the software
 
 
 strategies to minimize risks
