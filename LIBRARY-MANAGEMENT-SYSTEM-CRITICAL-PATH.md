@@ -1,0 +1,1 @@
+![Gant chart showing critical path and dependencies](https://github.com/maryam059/CS335-Library-Management-System/blob/main/CS335%20LIBRARY%20MANAGEMENT%20SYSTEM.png)
