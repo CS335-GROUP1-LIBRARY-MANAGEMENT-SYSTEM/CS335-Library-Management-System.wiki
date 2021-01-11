@@ -1,16 +1,16 @@
-## SN.TASKS 
-***
-1. Write a project proposal.
-1. Specify project objectives.
-1. Develop a work plan. (Dependent on 2)
-1. Gather system's functional requirements. (Dependent on 2)
-1. Gather system's non-functional requirements. (Dependent on 2)
-1. Create a Use case diagram. (Dependent on 4)
-1. Create a Class diagram. (Dependent on 4)
-1. Create an Entity Relation Diagram. (Dependent on 4)
-1. Create a business process flow diagram. (Dependent on 4)
-1. Determine the tasks to be done throughout the project. (Dependent on 1,2,3,4,5)
-1. Identify the dependencies of the tasks. 
+|SN|TASKS|DEPENDENCIES|
+|--|--------|------------
+|Write a project proposal|
+|2|Specify project objectives|.
+|3|Develop a work plan|2|
+|4|Gather system's functional requirements|2
+|5|Gather system's non-functional requirements|2|
+|6|Create a Use case diagram|4|
+7|Create a Class diagram|4|
+|1.| Create an Entity Relation Diagram|4
+1.| Create a business process flow diagram|4
+1.| Determine the tasks to be done throughout the project|1,2,3,4,5
+1. |Identify the dependencies of the tasks|
 1. Identify the risks associated with the project.
 1. Determine strategies to overcome the risks associated with the project. (Dependent on 12)
 1. Determine the critical path of the system. (Dependent on 2,3)
