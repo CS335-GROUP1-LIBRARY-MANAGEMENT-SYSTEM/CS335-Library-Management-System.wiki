@@ -8,3 +8,4 @@
 1. The system should provide online accessed materials
 1. The system should restrict downloadable materials
 1. The system should allow users to provide their complaints which will be reviewed by the system administrator
+1. The system should be able to calculate the payment fines of books returned after the due date.
